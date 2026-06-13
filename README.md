@@ -1,17 +1,23 @@
-# chat
+Chat 是一款 Windows 桌面端 AI 多模型聊天工具，一套应用连接所有主流大模型，数据完全保存在本地。
+它让你像使用网页版 AI 一样方便，但每个对话都可以自由切换模型、API 密钥和端点，特别适合需要同时使用多种模型、又不能把数据上传至第三方平台的用户。
 
-A new Flutter project.
+✨ 核心特性
+🤖 多模型聚合 – 支持 OpenAI、DeepSeek、通义千问、智谱、Moonshot、文心一言等，可自定义 API 端点，一个客户端全搞定
 
-## Getting Started
+🔐 独立对话配置 – 每个对话可绑定不同的 API Key、Base URL 和模型，互不干扰
 
-This project is a starting point for a Flutter application.
+⚡ 流式输出 – AI 回复像打字一样逐字显示，配合闪烁光标，沉浸感十足
 
-A few resources to get you started if this is your first Flutter project:
+🧠 深度思考 – 针对 DeepSeek 推理模型，完整展示思考过程并可折叠，让推理不再黑盒
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+📎 图片与文件上传 – 支持多模态识别，直接在对话中上传图片提问；文本文件自动读取内容发送
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+📂 纯本地存储 – 聊天记录、设置、模型列表全部保存在本地 JSON，无需联网，数据完全由你掌控
+
+🖥️ 原生 Windows 体验 – 基于 Flutter 构建，启动快、资源占用小，完美适配桌面操作习惯
+
+🔍 对话搜索 – 侧边栏支持快速搜索历史对话，找资料一秒直达
+
+🎨 现代 UI 设计 – Material 3 风格，圆润气泡、毛玻璃输入框、可折叠侧边栏，界面简洁且美观
+
+后续可以扩展为通用skills，确保每次聊天都能够有让下次聊天更符合个人
