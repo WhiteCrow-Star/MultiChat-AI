@@ -1,0 +1,25 @@
+name: multi_key_chat
+description: A Flutter Windows chat app with per-conversation API keys and models.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  provider: ^6.1.1
+  uuid: ^4.2.1
+  path_provider: ^2.1.1
+  intl: ^0.18.1
+  file_picker: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
